@@ -6,10 +6,11 @@ const mysql = require('mysql2/promise');
 const port = process.env.PORT || 3017;
 
 const dbConfig = {
-	host: "host",
-	user: "user",
-	password: "password",
-	database: "database",
+	host: "mysql-c9f4c21-comp2350wee02.h.aivencloud.com",
+	user: "avnadmin",
+	port: 19311,
+	password: "AVNS_eT82qrb5grVbPkog4Ta",
+	database: "defaultdb",
 	multipleStatements: false
 };
 
